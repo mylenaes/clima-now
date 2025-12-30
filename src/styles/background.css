@@ -1,0 +1,48 @@
+.background {
+  min-height: 100vh;
+  width: 100vw;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 1rem;
+  transition: background 0.3s ease;
+}
+
+.background-default {
+  background: linear-gradient(
+    135deg,
+    #93c5fd, /* azul claro */
+    #bfdbfe, /* azul bem suave */
+    #ffffff  /* branco */
+  );
+}
+
+
+
+.background-clear {
+  background: linear-gradient(135deg, #facc15, #f97316);
+}
+
+.background-clouds {
+  background: linear-gradient(135deg, #94a3b8, #475569);
+}
+
+.background-rain {
+  background: linear-gradient(135deg, #64748b, #1e293b);
+}
+
+.background-storm {
+  background: linear-gradient(135deg, #0f172a, #020617);
+}
+
+.background-snow {
+  background: linear-gradient(135deg, #e5e7eb, #9ca3af);
+  color: #1f2937;
+}
+
+.background-fog {
+  background: linear-gradient(135deg, #cbd5e1, #94a3b8);
+  color: #1f2937;
+}
